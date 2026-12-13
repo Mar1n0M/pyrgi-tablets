@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Pyrgi Tablets</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Phoenician&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Old+Italic&display=swap" rel="stylesheet">
+    <style>
+        #tablet-a-transcription {
+            font-family: "Noto Sans Phoenician", sans-serif;
+            direction: rtl;
+            text-align: right;
+            unicode-bidi: bidi-override;
+            white-space: pre;
+        }
+        #tablet-b-transcription, #tablet-c-transcription {
+            font-family: "Noto Sans Old Italic", sans-serif;
+        }
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+        html {
+            background: #ded9cd;
+        }
+        body {
+            margin: 0;
+            padding: 14px 14px 46px;
+            background: #efece2;
+            color: #1b1b1b;
+            font: 13px/1.55 Arial, Helvetica, sans-serif;
+        }
+        ::selection {
+            background: #ffe9a8;
+            color: #000;
+        }
+        body::before {
+            content: "PYRGI TABLETS";
+            display: block;
+            max-width: 1100px;
+            margin: 0 auto 12px;
+            padding: 9px 14px;
+            font: bold 15px/1.2 Verdana, Geneva, sans-serif;
+            letter-spacing: 4px;
+            color: #f2eee3;
+            background: linear-gradient(#6d8caa, #3c5972);
+            border: 1px solid #2a4054;
+            border-bottom-width: 3px;
+            text-shadow: 0 -1px 0 #1c2c3a;
+        }
+        #transcriptions,
+        #pictures,
+        #transliterations,
+        #translations {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            align-items: start;
+            column-gap: 0;
+            row-gap: 0;
+            max-width: 1100px;
+            margin: 0 auto 16px;
+            padding: 0 0 14px;
+            background-color: #ffffff;
+            background-image: linear-gradient(to right,
+                transparent 0,
+                transparent calc(33.3333% - 0.5px),
+                #e4dfd4 calc(33.3333% - 0.5px),
+                #e4dfd4 calc(33.3333% + 0.5px),
+                transparent calc(33.3333% + 0.5px),
+                transparent calc(66.6667% - 0.5px),
+                #e4dfd4 calc(66.6667% - 0.5px),
+                #e4dfd4 calc(66.6667% + 0.5px),
+                transparent calc(66.6667% + 0.5px),
+                transparent 100%);
+            border: 1px solid #aaa394;
+            box-shadow: 3px 3px 0 #cfc9ba;
+            font-size: 13px;
+        }
+        #transcriptions > h2,
+        #pictures > h2,
+        #transliterations > h2,
+        #translations > h2 {
+            grid-column: 1 / -1;
+            margin: 0 0 10px;
+            padding: 5px 14px;
+            font: bold 12px/1.7 Verdana, Geneva, sans-serif;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: #ffffff;
+            background: linear-gradient(#7d9ab4, #52708c);
+            border-bottom: 1px solid #3b556c;
+            text-shadow: 0 -1px 0 rgba(0, 0, 0, .38);
+        }
+        #transcriptions > pre,
+        #transcriptions > div,
+        #transliterations > div,
+        #translations > div {
+            min-width: 0;
+            margin: 0;
+            padding: 0 16px;
+            overflow-x: auto;
+        }
+        #transcriptions > pre {
+            padding-top: 2px;
+            font-size: 14px;
+            line-height: 2.1;
+            color: #2a2a2a;
+        }
+        #tablet-a-transcription {
+            line-height: 2.25;
+        }
+        #pictures > img {
+            display: block;
+            width: auto;
+            max-width: calc(100% - 32px);
+            height: auto;
+            margin: 0 auto 16px;
+            padding: 4px;
+            background: #ffffff;
+            border: 1px solid #b5ae9e;
+            box-shadow: 2px 2px 0 #e6e1d5;
+        }
+        #transliterations > div {
+            padding-bottom: 4px;
+            font-family: "Courier New", Courier, "DejaVu Sans Mono", monospace;
+            font-size: 12px;
+            line-height: 1.75;
+            color: #33322d;
+            word-break: break-word;
+        }
+        #translations > div {
+            padding-bottom: 4px;
+            font-family: Georgia, "Times New Roman", Times, serif;
+            font-size: 13px;
+            line-height: 1.7;
+            color: #22211d;
+        }
+        a {
+            color: #0645ad;
+            text-decoration: none;
+        }
+        a:visited {
+            color: #0b0080;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        a:active {
+            color: #faa700;
+        }
+        footer {
+            max-width: 1100px;
+            margin: 20px auto 0;
+            padding: 10px 12px;
+            font: 11px/1.7 "Courier New", Courier, monospace;
+            color: #5a564c;
+            text-align: center;
+            background: #f7f5ef;
+            border: 1px solid #c9c3b5;
+            box-shadow: 2px 2px 0 #d6d1c4;
+        }
+        footer p {
+            margin: 2px 0;
+        }
+    </style>
+</head>
+<body>
+    <div id='transcriptions'>
+        <h2>TRANSCRIPTIONS</h2>
+        <pre id='tablet-a-transcription'>
+            𐤋𐤓𐤁𐤕𐤋𐤏𐤔𐤕𐤓𐤕𐤀𐤔𐤓𐤒𐤓𐤔
+            𐤀𐤆𐤀𐤔𐤐𐤏𐤋𐤅𐤀𐤔𐤉𐤕𐤍
+            𐤕𐤁𐤓𐤉𐤀𐤅𐤋𐤍𐤔𐤌𐤋𐤊𐤏𐤋
+            𐤊𐤉𐤔𐤓𐤉𐤀[]𐤁𐤉𐤓𐤇𐤆𐤁𐤇
+            𐤔𐤌𐤔𐤁𐤌𐤕𐤍𐤀𐤁𐤁𐤕𐤅𐤁𐤍
+            𐤕𐤅𐤊𐤏𐤔𐤕𐤓𐤕𐤏𐤓𐤔𐤁𐤃𐤉
+            𐤋𐤌𐤋𐤊𐤉𐤔𐤍𐤕𐤔𐤋𐤔𐌉𐌉𐌉𐤁𐤉
+            𐤓𐤇𐤊𐤓𐤓𐤁𐤉𐤌𐤒𐤁𐤓
+            𐤀𐤋𐤌𐤅𐤔𐤍𐤕𐤋𐤌𐤀𐤔𐤀𐤋𐤌
+            𐤁𐤁𐤕𐤉𐤔𐤍𐤕𐤊𐤌𐤇𐤊𐤊𐤁𐤌
+            𐤀𐤋
+        </pre>
+        <pre id='tablet-b-transcription' style='display: inline-block; transform: scaleX(-1);'>
+            𐌉𐌕𐌀·𐌕𐌑𐌉𐌀·𐌉𐌂𐌀𐌂·𐌇𐌄
+            𐌃𐌀𐌌𐌀Σ𐌅𐌀·𐌅𐌀𐌕𐌉𐌄𐌙𐌄
+            𐌖𐌍𐌉𐌀𐌋𐌀𐌔𐌕𐌃𐌄𐌔·𐌏𐌄𐌌𐌉𐌀
+            𐌔𐌀·𐌌𐌄𐌙·𐌏𐌖𐌕𐌀·𐌏𐌄𐌚𐌀
+            𐌃𐌉𐌄𐌉·𐌅𐌄𐌋𐌉𐌀𐌍𐌀𐌔·𐌔𐌀𐌋
+            𐌂𐌋𐌖𐌅𐌄𐌍𐌉𐌀𐌔·𐌕𐌖𐌃𐌖
+            𐌂𐌄·𐌌𐌖𐌍𐌉𐌔𐌕𐌀𐌔·𐌏𐌖𐌅𐌀𐌔
+            𐌕𐌀𐌌𐌄𐌃𐌄𐌔𐌂𐌀·𐌉𐌋𐌀𐌂𐌅𐌄
+            𐌕𐌖𐌋𐌄𐌃𐌀𐌔𐌄·𐌍𐌀𐌂·𐌂𐌉·𐌀𐌅𐌉
+            𐌋·𐌙𐌖𐌃𐌄𐌀𐌃·𐌕𐌄Σ𐌉𐌀𐌌𐌄𐌉𐌕
+            𐌀𐌋𐌄·𐌉𐌋𐌀𐌂𐌅𐌄·𐌀𐌋Σ𐌀𐌔𐌄
+            𐌍𐌀𐌂·𐌀𐌕𐌃𐌀𐌍𐌄𐌔·𐌆𐌉𐌋𐌀𐌂
+            𐌀𐌋·𐌔𐌄𐌋𐌄𐌉𐌕𐌀𐌋𐌀·𐌀𐌂𐌍𐌀Σ𐌅
+            𐌄𐌃𐌔·𐌉𐌕𐌀𐌍𐌉𐌌·𐌇𐌄𐌃𐌀𐌌
+            𐌅𐌄·𐌀𐌅𐌉𐌋·𐌄𐌍𐌉𐌀𐌂𐌀·𐌐𐌖𐌋
+            𐌖𐌌𐌙𐌅𐌀· 
+        </pre>
+        <pre id='tablet-c-transcription' style='display: inline-block; transform: scaleX(-1);'>
+            𐌍𐌀𐌂·𐌏𐌄𐌚𐌀𐌃𐌉𐌄·𐌅𐌄𐌋
+            𐌉𐌉𐌖𐌍𐌀𐌔·𐌏𐌀𐌌𐌖𐌂𐌄
+            𐌂𐌋𐌄𐌅𐌀·𐌄𐌕𐌀𐌍𐌀𐌋·
+            𐌌𐌀𐌔𐌀𐌍·𐌕𐌉𐌖𐌃
+            𐌖𐌍𐌉𐌀𐌔·Σ𐌄𐌋𐌀𐌂𐌄·𐌅
+            𐌀𐌂𐌀𐌋·𐌕𐌌𐌉𐌀𐌋·𐌀
+            𐌅𐌉𐌋𐌙𐌅𐌀𐌋·𐌀𐌌𐌖𐌂
+            𐌄·𐌐𐌖𐌋𐌖𐌌𐌙𐌅
+            𐌀·𐌔𐌍𐌖𐌉𐌀𐌘
+        </pre>
+    </div>
+    <div id='pictures'>
+        <h2>IMAGES</h2>
+        <img id='A' src='./IMAGES/tablet_A.jpg' alt='Pyrgi tablet A'>
+        <img id='B' src='./IMAGES/tablet_B.jpg' alt='Pyrgi tablet B'>
+        <img id='C' src='./IMAGES/tablet_C.jpg' alt='Pyrgi tablet C'>
+    </div>
+    <div id='transliterations'>
+        <h2>TRANSLITERATIONS</h2>
+        <div id='transliteration-text-a'>ʾšr qdš ʾz, ʾš pʿl, wʾš ytn tbryʾ wlnš, mlk ʿl kyšryʾ yrḥ zbḥ šmš, bmtnʾ bbt. wbn tw, kʿštrt ʾrš bdy, lmlky šnt šlš 3, byrḥ krr, bym qbr ʾlm wšnt lmʾš ʾlm bbty šnt km h kkb m ʾl.</div>
+        <div id='transliteration-text-b'>[1] Ita tmia icac he / [2] ramašva vatieχe / [3] unial astres θemia / [4] sa meχ θuta θefa / [5] riei velianas sal / [6] cluvenias turu / [7] ce munistas θuvas/ [8] tameresca ilacve / [9] tulerase nac ci avi/ [10] l χar var tesiamet / [11] ale ilacve alšase / [12] nac atranes zila / [13] cal sel eita la acnašv / [14] ers Itanim heram/ [15] ve avil eniaca pul / [16] umχva</div>
+        <div id='transliteration-text-c'>[1] nac θefarie vel / [2] iiunas θamuce / [3] cleva etanal / [4] masan tiur / [5] unias šelace v / [6] acal tmial a / [7] vilχval amuc/ [8] e pulumχv / [9] a snuiaφ</div>
+    </div>
+    <div id='translations'>
+        <h2>TRANSLATIONS</h2>
+        <div id='translation-text-a'>For the Lady, for Astarte, this is the holy place, which was made, and which was placed (by) Tiberius Velianas, king over Kasriye (= Caerites?), during the month of the sacrifice to the Sun, as an offering in the temple. And he built a chamber (or -bn TW = "Tiberius Velianas built (it)"), because Astarte requested (this) from him, year three "3" of his reign, in the month of Krr, on the day of the burial of the divinity. And (may) the years of the statue of the deity in her temple (be) years like (or "as numerous as") the stars.</div>
+        <div id='translation-text-b'>This temple and sacred buildings (herama-šva) have been requested by Juno Astar(t)e...having been built at his own (sa) cost(?), Tiberius Velianas ...has given (tur-ce) (it) as an offering(?), (or "according to her own (sal) wishes (cluvenias)) (as) custodian(?) of the place(?) of the cella (or "the funeral chamber" tameres-ca) during the feast (of the month) of Tuler when three years (were) full (?) from the day of Tesiamet on the feast of (the month) Alsasa when the atranes of the magistrate (was??) (the) great acnasvers. Indeed, in this sanctuary, the years are (going to be) as many as the stars.</div>
+        <div id='translation-text-c'>When Tiberius Velianas had built (θamu-ce) the cleva ("altar(s)"? or "desiderata"?) of Etan (epithet of Uni?) he dedicated (šela-ce) an offering during the month (tiur) of Juno. The yearly (avil-χva-l literally "of the years") offerings for the temple were (amu-ce) (to be like the) eternal (snuiaφ?) stars.</div>
+    </div>
+    <footer>
+        <p>Created by Marino Marinović, 2026.</p>
+        <p><a href='https://en.wikipedia.org/wiki/Pyrgi_Tablets' target='_blank'>Images, transliterations, translations</a></p>
+        <p><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a></p>
+    </footer>
+</body>
+</html>
